@@ -1,0 +1,169 @@
+body {
+  background-color: #1D1D2A;
+  font-size: 24px;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+nav {
+  position: fixed;
+  border-right: 1px solid #282837;
+}
+
+#nav-container {
+  width: 300px;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 32px;
+  font-family: Montserrat;
+  font-weight: 900;
+  margin: 80px;
+  cursor: pointer;
+}
+
+.logo-blue {
+  color: #4A83F6;
+}
+
+.logo-white {
+  color: #FFFFFF;
+}
+
+.nav-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 300px;
+  height: 65px;
+  border-radius: 20px;
+}
+
+.nav-item:hover {
+  background-color: #4A83F6;
+  cursor: pointer;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+#profile {
+  position: absolute;
+  bottom: 130px;
+}
+
+.nav-icon {
+  width: 25.25px;
+  height: 25.57px;
+}
+
+#top-section {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+}
+
+#top-section,
+#main-section
+{
+  margin-left: 300px;
+  margin-right: 80px;
+}
+
+#search-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  margin: 80px;
+  position: relative;
+  max-width: 650px;
+}
+
+#bookInput {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #FFFFFF;
+  border-radius: 8px;
+  padding: 5px 40px 5px 10px;
+  font-size: 16px;
+  background-color: transparent;
+  color: #FFFFFF;
+}
+
+#searchButton {
+  padding: 0;
+  background: none;
+  border: none;
+  position: absolute;
+  top: 50%;
+  transform: translate(0, -50%);
+  right: 15px;
+  cursor: pointer;
+}
+
+#account {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.notifications,
+.profile-pic
+{
+  text-decoration: none;
+}
+
+#searchResults {
+  width: 100%;
+  font-size: 18px;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.book-card {
+  height: 180px;
+  border-radius: 16px;
+  padding: 16px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: end;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.book-info {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: white;
+}
+
+.book-info h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.book-info p {
+  margin: 3px 0 0;
+  font-size: 14px;
+}
+
+#result-wrapper {
+  padding: 0 80px;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <div id="nav-container">
+      <div id="logo">
+        <h1><span class="logo-blue">Prof</span><span class="logo-white">zee</span><span class="logo-blue">.</span></h1>
+      </div>
+      <div class="nav-item">
+        <img class="nav-icon" src="assets/dashboard.svg" alt="">
+        <a href="">Dashboard</a>
+      </div>
+      <div class="nav-item">
+        <img class="nav-icon" src="assets/collections.svg" alt="">
+        <a href="">My Collections</a>
+      </div>
+      <div class="nav-item">
+        <img class="nav-icon" src="assets/favourites.svg" alt="">
+        <a href="">Favourites</a>
+      </div>
+      <div id="profile">
+        <div class="nav-item">
+          <img class="nav-icon" src="assets/settings.svg" alt="">
+          <a href="">Settings</a>
+        </div>
+        <div class="nav-item">
+          <img class="nav-icon" src="assets/logout.svg" alt="">
+          <a href="">Logout</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <section id="top-section">
+    <div id="search-container">
+      <input type="text" id="bookInput" placeholder="Enter book title">
+      <button id="searchButton">
+        <img src="assets/search.svg" alt="">
+      </button>
+    </div>
+    <div id="account">
+      <a class="notifications" href="">
+        <img src="assets/notification.svg" alt="">
+      </a>
+      <a class="profile-pic" href="">
+        <img src="assets/profile-pic.svg" alt="">
+      </a>
+    </div>
+  </section>
+  <section id="main-section">
+    <div id="result-wrapper">
+      <div id="searchResults"></div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
